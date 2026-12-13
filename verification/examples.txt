@@ -1,0 +1,5 @@
+Exact row accounts checked: 64
+Nested prefix instances: 406 rainbow triangles checked: 12810
+One small marked colouring, ordered paths of lengths 2, 3, 4: [354, 144, 0]
+Seven-label witness in order: [2, 3, 1, 5, 0, 6, 7]
+Nine-label full rainbow and repeated middle edge checks passed
