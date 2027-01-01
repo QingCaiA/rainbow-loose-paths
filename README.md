@@ -1,8 +1,10 @@
-# The rainbow quota threshold of a four-triangle path
+# Rainbow quota thresholds for four triangles in a loose path
 
 [中文说明](README.zh-CN.md) · [Paper and proofs](PAPER.md) · [Statement index](CLAIMS.md) · [Literature and scope](PRIORITY.md) · [Kernel transcript](verification/check.txt)
 
-**The loose path of four triangles has threshold $\Theta(k^{6/5})$.** This order also holds after any fixed sequence of leaf and isolated-vertex additions. A single construction gives $O(k^{6/5})$ simultaneously for every longer path. The matching lower bound for paths of five or more triangles remains open here.
+The least order from which every list of colour quotas can be realized while avoiding a rainbow four-triangle path grows as $\Theta(k^{6/5})$. Any fixed sequence of leaf and isolated-vertex additions preserves this rate. For all longer paths the same construction gives a simultaneous $O(k^{6/5})$ upper bound.
+
+This study proves a matching lower bound for four triangles. The [paired law for longer loose paths](https://github.com/QingCaiA/rainbow-triangle-ranks/tree/8cd2409708c495c7aba15f5596d6c73abad99b1d) gives the exact orders for fixed lengths beyond four.
 
 ![The marked construction allows only one middle edge in a rainbow subgraph.](junctions.svg)
 
